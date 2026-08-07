@@ -17,7 +17,7 @@ run = "pnpm --filter @workspace/chai-chasers run dev"
 [services.production]
 build = [ "pnpm", "--filter", "@workspace/chai-chasers", "run", "build" ]
 serve = "static"
-publicDir = "artifacts/chai-chasers/dist/public"
+publicDir = "dist"
 
 [[services.production.rewrites]]
 from = "/*"
