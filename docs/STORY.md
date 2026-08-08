@@ -1,5 +1,3 @@
-**DRAFT — DO NOT PUBLISH BEFORE RELEASE**
-
 # The story behind Glee-fully Chai Chasers
 
 ## The idea
