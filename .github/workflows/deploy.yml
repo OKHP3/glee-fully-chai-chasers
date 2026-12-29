@@ -44,7 +44,8 @@ jobs:
         env:
           SKIP_ORACLE: "1"
       - run: pnpm run validate:assets
-      - run: pnpm run build
+      # The game, then the design deck and the build story beside it.
+      - run: pnpm run build:pages
 
       - name: Brand-string gate — shipped bundle must be clean
         run: |

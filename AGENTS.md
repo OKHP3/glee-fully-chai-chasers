@@ -107,6 +107,10 @@ Correction to the scaffolding paragraph above: the game has no React or database
 runtime dependency, but `vite.config.ts` does copy scene HTML from
 `artifacts/mockup-sandbox/public/scenes/` into the shipped build. Those scene files
 are real production build inputs. Slides/video are separate showcase applications.
+Since 2026-12-29 the Pages workflow runs `pnpm run build:pages`, which builds the
+game and then publishes both showcase apps beside it under `/chai-chasers-slides/`
+and `/chai-chasers-video/` (`scripts/build-showcase.mjs`). Nothing visitors open
+needs Replit hosting; see `DEPLOYMENT.md`.
 Do not infer that all `artifacts/` files are unreachable from production output.
 
 ```bash

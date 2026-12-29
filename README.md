@@ -64,7 +64,7 @@ npm run validate:assets   # asset manifest and provenance gate
 npm run build             # tsc --noEmit, then the Vite production build
 ```
 
-The game is a Vite + TypeScript single-page app with no framework. Game math lives in `src/engine/` and stays free of DOM imports. The browser UI lives in `src/ui/`, owns presentation timing, and owns zero game math. Audio synthesis lives in `src/audio/`. `lib/`, `artifacts/`, and the pnpm workspace file are Replit workspace scaffolding for side artifacts such as the showcase video, and are not part of the shipped game bundle.
+The game is a Vite + TypeScript single-page app with no framework. Game math lives in `src/engine/` and stays free of DOM imports. The browser UI lives in `src/ui/`, owns presentation timing, and owns zero game math. Audio synthesis lives in `src/audio/`. `lib/`, `artifacts/`, and the pnpm workspace file started as Replit workspace scaffolding for side artifacts and are not part of the game bundle. Two of those side artifacts, the [design deck](https://okhp3.github.io/glee-fully-chai-chasers/chai-chasers-slides/) and the [build story](https://okhp3.github.io/glee-fully-chai-chasers/chai-chasers-video/), are published beside the game by `npm run build:pages`.
 
 ## Engineering status
 

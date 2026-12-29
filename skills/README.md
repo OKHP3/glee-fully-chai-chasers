@@ -30,7 +30,7 @@ This collection currently contains six skills: five Replit-focused workflows
 and the pre-existing `okhp3-skill-promotion` publication workflow.
 
 Four Replit skills were extracted directly from debugging the
-[Glee-fully Chai Chasers](https://glee-fully-chai-chasers.replit.app)
+[Glee-fully Chai Chasers](https://okhp3.github.io/glee-fully-chai-chasers/)
 Designathon project: canvas-board came from layout correction cycles,
 design-pipeline from discovering the extract→graduate loop piecemeal,
 multi-artifact from blank-preview failures and catalog drift, and

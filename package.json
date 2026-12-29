@@ -8,6 +8,7 @@
     "dev": "vite",
     "test": "vitest run src",
     "build": "node scripts/check-cdn-urls.mjs && tsc --noEmit && vite build && node scripts/check-cdn-urls.mjs --root=dist",
+    "build:pages": "pnpm run build && node scripts/build-showcase.mjs && node scripts/check-cdn-urls.mjs --root=dist",
     "preview": "vite preview",
     "assets:generate": "node scripts/generate-assets.mjs",
     "validate:assets": "node scripts/validate-assets.mjs",

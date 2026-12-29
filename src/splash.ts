@@ -10,15 +10,16 @@
 import { load, save, loadGameState } from "./state";
 import { renderHowItWorks } from "./ui/how-it-works";
 
-const REPLIT_SHOWCASE_ORIGIN = "https://glee-fully-chai-chasers.replit.app";
-
+/**
+ * Address of the design deck or the build story. Both are served beside the
+ * game on every host, so the address only depends on the site's base path.
+ * `scripts/build-showcase.mjs` puts them there on GitHub Pages.
+ */
 export function resolveShowcaseUrl(
   pathname: "/chai-chasers-slides/" | "/chai-chasers-video/",
-  hostname = window.location.hostname,
+  baseUrl: string = import.meta.env?.BASE_URL ?? "/",
 ): string {
-  return hostname.endsWith(".github.io")
-    ? `${REPLIT_SHOWCASE_ORIGIN}${pathname}`
-    : pathname;
+  return `${baseUrl}${pathname.slice(1)}`;
 }
 
 /**
