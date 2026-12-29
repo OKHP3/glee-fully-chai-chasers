@@ -87,27 +87,22 @@ describe("renderSplash – Designathon showcase links", () => {
     expect(container.querySelector("iframe")).toBeNull();
   });
 
-  it("uses the validated Replit destinations on GitHub Pages", () => {
-    expect(resolveShowcaseUrl("/chai-chasers-slides/", "okhp3.github.io")).toBe(
-      "https://glee-fully-chai-chasers.replit.app/chai-chasers-slides/",
+  it("stays on the GitHub Pages site, beside the game", () => {
+    const pagesBase = "/glee-fully-chai-chasers/";
+    expect(resolveShowcaseUrl("/chai-chasers-slides/", pagesBase)).toBe(
+      "/glee-fully-chai-chasers/chai-chasers-slides/",
     );
-    expect(resolveShowcaseUrl("/chai-chasers-video/", "okhp3.github.io")).toBe(
-      "https://glee-fully-chai-chasers.replit.app/chai-chasers-video/",
+    expect(resolveShowcaseUrl("/chai-chasers-video/", pagesBase)).toBe(
+      "/glee-fully-chai-chasers/chai-chasers-video/",
     );
   });
 
-  it("keeps same-origin paths on Replit-hosted builds", () => {
-    expect(
-      resolveShowcaseUrl(
-        "/chai-chasers-slides/",
-        "glee-fully-chai-chasers.replit.app",
-      ),
-    ).toBe("/chai-chasers-slides/");
-    expect(
-      resolveShowcaseUrl(
-        "/chai-chasers-video/",
-        "glee-fully-chai-chasers.replit.app",
-      ),
-    ).toBe("/chai-chasers-video/");
+  it("uses root paths when the site is served from the root", () => {
+    expect(resolveShowcaseUrl("/chai-chasers-slides/", "/")).toBe(
+      "/chai-chasers-slides/",
+    );
+    expect(resolveShowcaseUrl("/chai-chasers-video/", "/")).toBe(
+      "/chai-chasers-video/",
+    );
   });
 });

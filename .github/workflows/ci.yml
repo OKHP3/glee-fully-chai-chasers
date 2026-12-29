@@ -134,8 +134,8 @@ jobs:
           # public/fonts/.
           node scripts/check-cdn-urls.mjs --self-test
           node scripts/check-cdn-urls.mjs
-      - name: Build — catch TypeScript and bundler errors before merge
-        run: pnpm run build
+      - name: Build the full Pages site — catch TypeScript and bundler errors in the game, deck, and build story
+        run: pnpm run build:pages
 
       - name: Verify How It Works scene files are present in dist
         run: |
