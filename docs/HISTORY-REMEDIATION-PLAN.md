@@ -1,9 +1,9 @@
 # Public History Remediation Plan
 
-**Status:** prepared for owner review; not executed
+**Status:** completed on December 29, 2026
 **Purpose:** provide a safe, reversible plan for removing private source material from public Git history while preserving the approved birthday narrative and the current release tree.
 
-This is a coordination and review artifact, not an instruction to rewrite history. No force-push, deletion, ref rewrite, or collaborator resynchronization has been performed as part of the current release close-out.
+The cleanup was completed on December 29, 2026. The plan below is kept as it was prepared, as the record of how the work was scoped. It does not authorize another rewrite.
 
 ## Current state and affected-history inventory
 

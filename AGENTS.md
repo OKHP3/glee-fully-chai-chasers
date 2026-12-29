@@ -22,7 +22,7 @@ Read these in order when the task touches product behavior, UI, content, or arch
 8. `docs/ASSET-CHECKLIST.md` — provenance and release inventory.
 9. `docs/ANALYTICS-PRIVACY.md` — the only permitted measurement policy.
 10. `docs/RELEASE-SCOPE.md` — the current shipped/deferred/retired boundary and open gates.
-11. `docs/HISTORY-REMEDIATION-PLAN.md` — the review-only public-history cleanup plan.
+11. `docs/HISTORY-REMEDIATION-PLAN.md` — the public-history cleanup plan, completed on December 29, 2026.
 
 Historical handoffs, assessments, pasted prompts, and `attached_assets/` are context only. In particular, do not build from `docs/DESIGN-HANDOFF.md`, `docs/REPLIT-HANDOFF.md`, or `docs/REPLIT-IMPLEMENTATION-BRIEF.md` when they conflict with the canonical documents above.
 
@@ -51,7 +51,7 @@ The current release boundary is recorded in `docs/RELEASE-SCOPE.md`. In brief, t
 
 Note the Birthday Reveal distinction, because it has been mis-stated before. The birthday **message** and the **10,000-coin grant** are shipped, on the splash, gated to the July 1 to 31 window and claimable once per device per year. Only the Reveal **scene**, the animated moment described in the spec, is unshipped. Do not describe the birthday feature as unshipped in any public artifact.
 
-The current checkout is tree-clean for the known private directories, but that is not history cleanliness. The review-only remediation plan in `docs/HISTORY-REMEDIATION-PLAN.md` must be owner-approved and coordinated before any history rewrite; no collaborator may force-push or resync from an unreviewed rewrite.
+The public Git history cleanup was completed on December 29, 2026. Work only from a clone made after that date: never push, merge, or sync a branch from an older clone or workspace. Any further history rewrite needs its own owner approval, and no collaborator may force-push.
 
 The approved realignment also leaves a math migration gap: legacy uses of twelve remain in some engine constants (including level/treat-cap behavior). Do not expand those uses or silently retune them; any migration belongs to the engine owner and must be simulation-backed.
 

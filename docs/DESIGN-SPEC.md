@@ -208,4 +208,4 @@ The original build-order language above is retained as dated design history. For
 
 ## 17. Release and history boundary
 
-The current product is shipped to the owner-approved boundary in `docs/RELEASE-SCOPE.md`; it is not a claim that every adopted idea in this historical specification is implemented. The public tree and deployed bundle must remain free of private source material, while repository history requires the separate, reversible process in `docs/HISTORY-REMEDIATION-PLAN.md`. No history rewrite is authorized by the specification.
+The current product is shipped to the owner-approved boundary in `docs/RELEASE-SCOPE.md`; it is not a claim that every adopted idea in this historical specification is implemented. The public tree and deployed bundle must remain free of private source material, and so must the repository history, whose cleanup was completed on December 29, 2026 (`docs/HISTORY-REMEDIATION-PLAN.md`). No further history rewrite is authorized by the specification.

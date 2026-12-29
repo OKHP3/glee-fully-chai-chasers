@@ -2,6 +2,8 @@
 
 **Status:** dated assessment, not a replacement for the canonical specification or decision log
 
+**Update:** the public Git history cleanup described below as unfinished was completed on December 29, 2026.
+
 **Scope:** the deployed game and public repository compared with Jamie's three opening directives from the July 2026 collaboration thread
 
 **Public-narrative rule:** this retrospective intentionally preserves the conclusions without reproducing private working backstory. The entire public motivation remains: a personalized birthday gift built around a genre Glee loves.

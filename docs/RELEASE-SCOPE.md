@@ -38,9 +38,9 @@ The shipped product is the birthday game that exists today: an original, free, m
 
 1. **Full-game payout band:** the 2026-09-08 fleet is above the documented 95–98% design band under its stated mixed player model. Jamie must decide the release treatment before any retune; no math change is authorized by this document.
 2. **Lap Quest termination:** the documented reachable non-terminating path remains a separate correctness gate. The current feature must not be called unconditionally complete until the bounded repair and full-game harness coverage are accepted.
-3. **Public history:** the current tree and deployed bundle are distinct from Git history. The remediation plan in `HISTORY-REMEDIATION-PLAN.md` is prepared but not executed.
+3. **Public history:** closed. The cleanup planned in `HISTORY-REMEDIATION-PLAN.md` was completed on December 29, 2026.
 4. **External public-page targets:** the target repositories for the bounded page refreshes are not present in this checkout, so no external publication claim is made here.
 
 ## Completion statement
 
-The current product is **shipped to the approved release boundary**, not an accidental partial implementation: the listed core game and bonus systems are the product; the deferred rows are an intentional roadmap; the retired shelf is not canonical; the open gates still block an unconditional repository-and-history closure claim. A later release may change this boundary only through a dated owner decision and an updated matrix.
+The current product is **shipped to the approved release boundary**, not an accidental partial implementation: the listed core game and bonus systems are the product; the deferred rows are an intentional roadmap; the retired shelf is not canonical; the remaining open gates still block an unconditional closure claim. A later release may change this boundary only through a dated owner decision and an updated matrix.
