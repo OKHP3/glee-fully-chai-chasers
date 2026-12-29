@@ -54,7 +54,7 @@ catalog:
   clsx: ^2.1.1
   drizzle-orm: ^0.45.4
   framer-motion: ^13.4.0
-  lucide-react: ^1.95.0
+  lucide-react: ^1.96.0
   # Must be this exact version because expo requires it
   react: 19.1.0
   # Must be this exact version because expo requires it
@@ -62,7 +62,7 @@ catalog:
   tailwind-merge: ^3.7.3
   tailwindcss: ^4.3.5
   tsx: ^4.23.16
-  vite: ^8.4.5
+  vite: ^8.4.6
   wouter: ^3.13.0
   zod: ^4.6.7
 
