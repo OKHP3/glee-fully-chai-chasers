@@ -38,6 +38,6 @@
     "tsx": "catalog:",
     "typescript": "^7.1.2",
     "vite": "catalog:",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.11"
   }
 }
