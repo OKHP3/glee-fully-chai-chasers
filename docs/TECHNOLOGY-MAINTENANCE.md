@@ -101,7 +101,7 @@ The [pnpm setup implementation](https://github.com/pnpm/action-setup/blob/v6.1.0
 | React / React DOM update | Existing exact 19.1.0 Expo compatibility comments remain binding; audit continues to show newer releases | Owner confirms constraint removal or compatible replacement; validate all React showcase consumers together |
 | Vite / Vitest / CSS / animation major | Keep root and shared catalog aligned; inspect breaking changes | Full test/oracle suite, build, all affected showcase checks, mobile rendering, reduced motion, audio controls, console |
 | Transitive dependency or security override is stale | Upgrade its direct parent or make a bounded, justified override update; do not globally force all transitive versions to latest | Resolver compatibility, frozen lockfile, security review and full CI |
-| Secondary mockup `package-lock.json` differs from pnpm | Determine whether any supported independent npm install still consumes it; then reconcile or retire through a separate reviewed PR | Preserve bytes until that consumer decision; pnpm lock remains canonical |
+| Standalone mockup npm install | Keep the sandbox manifest compatible with both installers. Review both lockfiles together when changing its dependencies. | Clean npm and frozen pnpm checks must pass. The pnpm lock remains canonical for production. |
 | Browser standards, OpenAPI, hosted services, system tools | Review official release/compatibility guidance monthly and after a related major update | Relevant schema/browser/deployment checks; service/API changes never expand S25 data collection |
 
 No automated workflow installs new versions on Jamie's computer, rewrites Replit modules, retunes the engine, or merges directly to `main`. The automated outcome is a proposed dependency update plus evidence; successful integration and deployment are separate states.
@@ -141,3 +141,25 @@ Verification on 2026-09-18 America/Chicago (2026-09-19 UTC):
 | Production updated | Not claimed | No game dependency upgrade or deployment in this change | Verify approved merge SHA, Pages run and live site after a future upgrade |
 
 Recommended next action: review and merge this maintenance PR, then run the inventory workflow once from `main` and verify Dependabot's first update job before treating the pipeline as active.
+
+## Standalone mockup sandbox support
+
+The owner confirmed standalone npm support on December 30, 2026 (America/Chicago).
+Use a clean checkout with the Node version from `.node-version`. The sandbox needs
+the repository's TypeScript configuration and scene inputs, but it can install
+its own dependencies without a root install.
+
+```sh
+cd artifacts/mockup-sandbox
+npm ci --ignore-scripts
+npm run check-exports
+npm run typecheck
+PORT=5000 BASE_PATH=/ npm run build
+```
+
+Keep workspace installation and release builds on frozen pnpm. Use a separate
+clean checkout for the standalone check to keep npm from replacing an existing
+pnpm installation. Use npm-compatible versions in the sandbox manifest. When
+changing a shared catalog entry, review the corresponding sandbox version
+and refresh both locks as needed. Preserve the release-age policy. Validate
+the secondary lock with a clean install and include it in the offline inventory.
