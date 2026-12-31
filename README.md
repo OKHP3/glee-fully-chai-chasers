@@ -105,6 +105,8 @@ For the product canon and collaboration guide, begin with [AGENTS.md](./AGENTS.m
 
 The engineering case study, including the multi-agent governance pattern behind the build, lives at [overkillhill.com/projects/glee-fully-chai-chasers](https://overkillhill.com/projects/glee-fully-chai-chasers/). The player-facing home is [glee-fully.tools/arcade](https://glee-fully.tools/arcade/).
 
+This repository holds only the game. The [Glee-fully Tools](https://github.com/OKHP3/glee-fullytools) repository holds the site and its arcade page, and new Glee-fully tools start in [Glee-fully Tools FoundRy](https://github.com/OKHP3/glee-fullytools-foundry).
+
 ---
 
 *Inspired by Glee's sparkle, fueled by iced chai, and made with facts-on-facts love.*
