@@ -41,8 +41,37 @@ jobs:
       - name: Test technology inventory and maintenance configuration
         run: python -B -m unittest discover -s scripts/tests -v
 
+      - name: Check the offline inventory including the sandbox npm lock
+        run: python scripts/technology_audit.py --output .local/technology-audit/latest
+
       - name: Run offline landing contract and manifest tests
         run: python -B -m unittest discover -s skills/promotion-handoff/tests -v
+
+  sandbox-npm:
+    name: Standalone sandbox npm install
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          check-latest: true
+          package-manager-cache: false
+      - name: Check the sandbox without a workspace install
+        working-directory: artifacts/mockup-sandbox
+        env:
+          PORT: '5000'
+          BASE_PATH: /
+        run: |
+          npm ci --ignore-scripts
+          npm ls --all
+          npm run check-exports
+          npm run typecheck
+          npm run build
+          git diff --exit-code -- package.json package-lock.json ../../pnpm-lock.yaml
 
   verify:
     runs-on: ubuntu-latest
